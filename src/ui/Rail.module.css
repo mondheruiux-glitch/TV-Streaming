@@ -1,0 +1,5 @@
+.rail { position: relative; padding-bottom: 2.75rem; }
+.title { height: 2.75rem; margin-bottom: 1.25rem; font-size: 2.25rem; line-height: 2.75rem; font-weight: 600; color: var(--muted); }
+.note { margin-left: 1.25rem; font-size: 1.5rem; font-weight: 450; color: var(--muted); }
+.active .title { color: var(--text); }
+.track { display: grid; grid-auto-flow: column; justify-content: start; gap: 1.5rem; transition: transform var(--move); }

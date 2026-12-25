@@ -1,0 +1,10 @@
+.picture { position: absolute; top: 0; left: 0; width: 120rem; height: 67.5rem; }
+.shade { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(to right, rgba(19, 16, 21, 0.94) 0%, rgba(19, 16, 21, 0.78) 45%, rgba(19, 16, 21, 0.35) 100%); }
+.content { position: absolute; top: 0; left: 7rem; right: 0; bottom: 0; }
+.text { position: absolute; top: 17rem; left: 2rem; width: 54rem; }
+.text h1 { font: 800 5.5rem/6rem var(--display); letter-spacing: -0.03em; }
+.text p { width: 46rem; margin-top: 2rem; font-size: 2rem; line-height: 2.875rem; color: var(--soft); }
+.action { display: grid; justify-content: start; margin-top: 2.75rem; }
+.scan { position: absolute; top: 10rem; right: var(--safe-x); width: 40rem; padding: 3rem; border-radius: 2rem; background: var(--ink); box-shadow: inset 0 0 0 0.0625rem rgba(255, 255, 255, 0.2); }
+.scan h2 { margin-top: 2rem; font-size: 2.25rem; line-height: 2.75rem; font-weight: 600; }
+.scan p { margin-top: 0.75rem; color: var(--soft); }

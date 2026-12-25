@@ -1,0 +1,9 @@
+.button {
+  position: relative; display: flex; align-items: center; justify-content: center; width: 4.25rem; height: 4.25rem; border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16); box-shadow: inset 0 0 0 0.0625rem rgba(255, 255, 255, 0.24); transition: transform var(--move);
+}
+.button svg { width: 1.875rem; height: 1.875rem; }
+.button[data-focused] { background: #fff; color: var(--ink); transform: scale(1.08); }
+/* A lone icon is hard to read from a sofa, so its name shows while it is focused. */
+.label { position: absolute; top: 4.75rem; left: 50%; transform: translateX(-50%); color: #fff; font-size: 1.5rem; line-height: 2rem; white-space: nowrap; opacity: 0; }
+.button[data-focused] .label { opacity: 1; }

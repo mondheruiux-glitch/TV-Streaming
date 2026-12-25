@@ -1,0 +1,13 @@
+.screen { position: absolute; top: 0; left: 0; right: 0; bottom: 0; overflow: hidden; }
+.hero { position: absolute; top: 0; left: 0; right: 0; bottom: 0; transition: opacity var(--move); }
+.page { position: absolute; top: 0; left: 0; right: 0; padding-left: var(--safe-x); transition: transform var(--move); }
+.top { position: relative; height: 40.5rem; transition: opacity var(--move); }
+.more { transition: opacity var(--move); }
+.faded { opacity: 0; }
+.text { position: absolute; bottom: 4.5rem; left: 0; width: 56rem; }
+.actions { display: grid; grid-auto-flow: column; justify-content: start; gap: 1.25rem; margin-top: 1.75rem; }
+.pinned { position: absolute; z-index: 1; top: 4rem; left: var(--safe-x); font: 800 3rem/4rem var(--display); letter-spacing: -0.02em; opacity: 0; transition: opacity var(--move); }
+.pinned.on { opacity: 1; }
+
+.fullText { margin: 2rem 0 2.5rem; color: var(--soft); }
+.close { display: grid; justify-content: start; }

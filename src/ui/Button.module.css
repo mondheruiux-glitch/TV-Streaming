@@ -1,0 +1,16 @@
+.button {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 0.75rem;
+  align-items: center;
+  height: 4.25rem;
+  padding: 0 1.75rem;
+  border-radius: 2.125rem;
+  background: var(--surface-hi);
+  color: var(--text);
+  font-weight: 550;
+  white-space: nowrap;
+  transition: transform var(--move);
+}
+.button svg { width: 1.75rem; height: 1.75rem; }
+.button[data-focused] { background: #fff; color: var(--ink); transform: scale(1.05); }

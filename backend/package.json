@@ -1,0 +1,10 @@
+{
+  "name": "ic-tv-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "firebase emulators:exec --project demo-ic-tv \"node seed.mjs --stay\"",
+    "test": "firebase emulators:exec --project demo-ic-tv \"node --test tests/\""
+  },
+  "devDependencies": { "firebase-tools": "^16.0.1" }
+}

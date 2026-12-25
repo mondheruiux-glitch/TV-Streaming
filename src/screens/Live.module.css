@@ -1,0 +1,16 @@
+.screen { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #000; }
+.info { position: absolute; top: 0; left: 0; right: 0; bottom: 0; opacity: 0; transition: opacity var(--move); }
+.info.on { opacity: 1; }
+.shade { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(to top, rgba(19, 16, 21, 0.96) 28%, rgba(19, 16, 21, 0) 78%), linear-gradient(to right, rgba(19, 16, 21, 0.8), rgba(19, 16, 21, 0) 16rem); }
+.dark { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(19, 16, 21, 0.86); opacity: 0; transition: opacity var(--move); }
+.dark.on { opacity: 1; }
+/* Starts right of the menu, so Left always leads to it. */
+.content { position: absolute; top: 0; left: 7rem; right: 0; bottom: 0; }
+.controls { position: absolute; left: 2rem; right: var(--safe-x); bottom: 12.75rem; transition: opacity var(--move); }
+.controls.off { opacity: 0; }
+.controls h1 { margin-top: 1.25rem; font: 800 3.5rem/4rem var(--display); letter-spacing: -0.025em; }
+.controls p { margin-top: 0.75rem; color: var(--soft); }
+.actions { display: grid; grid-auto-flow: column; justify-content: start; gap: 1.25rem; margin-top: 2rem; }
+.edge { position: absolute; top: 20rem; left: 0; bottom: 0; width: 7.5rem; pointer-events: none; background: linear-gradient(to right, var(--ink) 80%, rgba(19, 16, 21, 0)); opacity: 0; transition: opacity var(--move); }
+.edge.on { opacity: 1; }
+.message { position: absolute; top: 24rem; left: var(--page-x); font-size: 2.25rem; line-height: 3rem; }

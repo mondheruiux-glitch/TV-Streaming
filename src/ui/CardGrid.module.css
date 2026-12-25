@@ -1,0 +1,3 @@
+/* Room on every side for the focused card to grow without being cut. */
+.window { position: absolute; overflow: hidden; padding: 1.5rem 0 0 2rem; margin: -1.5rem 0 0 -2rem; }
+.grid { display: grid; justify-content: start; gap: 1.75rem 1.5rem; transition: transform var(--move); }

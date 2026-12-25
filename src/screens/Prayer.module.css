@@ -1,0 +1,23 @@
+.content { position: absolute; top: 0; left: 7rem; right: 0; bottom: 0; }
+.hero { position: absolute; top: 3rem; left: 2rem; right: var(--safe-x); display: grid; justify-items: center; text-align: center; }
+.hero h1 { margin-top: 0.75rem; font: 350 8rem/9rem var(--ui); letter-spacing: -0.03em; }
+.next { margin-top: 0.5rem; font-size: 2.25rem; line-height: 3rem; }
+.next b { font-weight: 650; font-variant-numeric: tabular-nums; }
+.date { color: var(--soft); }
+/* Same tint as the website's cards, one flat layer. */
+.card { position: absolute; border-radius: var(--r-lg); background: rgba(10, 22, 50, 0.42); box-shadow: inset 0 0 0 0.0625rem rgba(255, 255, 255, 0.14); }
+.times { top: 27.25rem; left: 2rem; right: var(--safe-x); height: 16.75rem; padding: 1.25rem 1.5rem; }
+.source { display: grid; grid-template-columns: 1fr auto; padding: 0 0.5rem 1rem; border-bottom: 0.0625rem solid rgba(255, 255, 255, 0.18); font-size: 1.5rem; line-height: 2rem; color: var(--soft); font-variant-numeric: tabular-nums; }
+.row { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.75rem; margin: 0.75rem 0 0; padding: 0; list-style: none; }
+.time { display: grid; justify-items: center; padding: 0.875rem 0; border-radius: var(--r-md); }
+.time svg { width: 3.25rem; height: 3.25rem; margin: 0.25rem 0; }
+.time b { font-size: 2.25rem; line-height: 2.75rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.now { background: rgba(255, 255, 255, 0.2); box-shadow: inset 0 0 0 0.125rem rgba(255, 255, 255, 0.4); }
+.day { top: 45.5rem; left: 2rem; width: 51.75rem; height: 18.625rem; padding: 1.5rem 2rem; }
+.day svg { display: block; width: 47.75rem; height: 12.45rem; }
+.ends { display: grid; grid-template-columns: 1fr auto; margin-top: 0.5rem; }
+.qibla { top: 45.5rem; right: var(--safe-x); width: 51.75rem; height: 18.625rem; padding: 1.75rem 2rem; }
+.qibla h2 { font-size: 1.75rem; line-height: 2.5rem; font-weight: 600; }
+.qibla b { display: block; margin: 0.75rem 0 0.5rem; font: 650 4rem/4.5rem var(--ui); }
+.qibla p { color: var(--soft); width: 28rem; }
+.qibla svg { position: absolute; top: 1.3125rem; right: 2rem; width: 16rem; height: 16rem; }

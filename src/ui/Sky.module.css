@@ -1,0 +1,5 @@
+.sky, .fill { position: absolute; top: 0; left: 0; right: 0; bottom: 0; }
+/* Keeps white text readable on the midday sky, and the menu readable on the left. */
+.shade { background: linear-gradient(to right, rgba(19, 16, 21, 0.62), rgba(19, 16, 21, 0) 18rem), rgba(10, 20, 45, 0.3); }
+.stars { position: absolute; top: 0; left: 0; right: 0; height: 56%; }
+.stars span { position: absolute; border-radius: 50%; background: #fff; }

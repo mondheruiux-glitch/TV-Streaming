@@ -1,0 +1,5 @@
+.stage { position: absolute; z-index: 3; top: 0; left: 0; right: 0; bottom: 0; background: var(--ink); opacity: 0; pointer-events: none; transition: opacity var(--move); }
+.on { opacity: 1; }
+.in { position: absolute; top: 0; left: 0; right: 0; bottom: 0; animation: appear 220ms linear; }
+@keyframes appear { from { opacity: 0; } }
+.text { position: absolute; bottom: 36rem; left: var(--page-x); width: 56rem; }

@@ -1,0 +1,26 @@
+/* Starts to the right of the side menu, so Left always leads into it. */
+.content { position: absolute; z-index: 4; top: 0; left: 7rem; right: 0; bottom: 0; }
+
+/* Live billboard */
+.live { position: absolute; top: 0; left: 0; right: 0; bottom: 0; }
+.video { position: absolute; top: 0; left: 0; right: 0; bottom: 0; opacity: 0; transition: opacity 240ms linear; }
+.video.on { opacity: 1; }
+.scrim {
+  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background:
+    linear-gradient(to top, var(--ink) 25rem, rgba(19, 16, 21, 0) 46rem),
+    linear-gradient(to right, var(--ink) 0, rgba(19, 16, 21, 0.9) 24rem, rgba(19, 16, 21, 0.6) 46rem, rgba(19, 16, 21, 0) 78rem);
+}
+.hero { position: absolute; bottom: 36rem; left: 2rem; width: 56rem; transition: opacity var(--move); }
+.liveTitle { margin-top: 1.25rem; }
+.now { display: grid; grid-auto-flow: column; justify-content: start; gap: 1.75rem; margin-top: 1rem; color: var(--soft); }
+.actions { display: grid; grid-auto-flow: column; justify-content: start; gap: 1.25rem; margin-top: 1.75rem; }
+.hidden { opacity: 0; pointer-events: none; }
+/* Holds the space until the live picture starts. */
+.waiting { position: absolute; top: 5rem; right: 18rem; height: 27rem; width: 20.5rem; }
+
+.window { position: absolute; top: 34.25rem; left: -7rem; right: 0; bottom: 0; overflow: hidden; }
+.rows { position: absolute; top: 0; left: 9rem; right: 0; bottom: 0; }
+.rowsInner { transition: transform var(--move); }
+/* Cards that have scrolled past fade out under the menu icons. */
+.edge { position: absolute; top: 0; left: 0; bottom: 0; width: 7.5rem; pointer-events: none; background: linear-gradient(to right, var(--ink) 80%, rgba(19, 16, 21, 0)); }

@@ -1,0 +1,42 @@
+{
+  "name": "ic-tv",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=5190",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port=5191",
+    "images": "node scripts/make-card-images.mjs",
+    "test": "vitest run",
+    "test:remote": "node tests/remote/walk.mjs",
+    "test:layout": "node tests/remote/layout.mjs",
+    "test:live": "node tests/remote/live.mjs",
+    "signin": "npm --prefix backend start",
+    "dev:phone": "vite --port=5190 --host",
+    "test:backend": "npm --prefix backend test",
+    "test:signin": "node tests/remote/signin.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "@noriginmedia/norigin-spatial-navigation": "^3.4.0",
+    "firebase": "^13.5.1",
+    "lucide-react": "^0.546.0",
+    "qrcode-generator": "^2.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "^5.1.2"
+  }
+}

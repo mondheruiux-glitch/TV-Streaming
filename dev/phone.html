@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- Stand-in for the website's #tv page, so TV sign-in can be tried on this computer. Never part of a release. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sign in your TV</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    body { min-height: 100vh; padding: 1.5rem 1.25rem; background: #131015; color: #fff; font: 1rem/1.5 system-ui, sans-serif; }
+    main { max-width: 26rem; margin: 0 auto; }
+    img { height: 1.5rem; display: block; margin-bottom: 3rem; }
+    h1 { font-size: 1.875rem; line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 0.75rem; }
+    p { color: rgba(255, 255, 255, 0.8); margin-bottom: 1.5rem; }
+    form { display: grid; gap: 0.875rem; }
+    label { display: grid; gap: 0.375rem; font-size: 0.875rem; }
+    input { height: 3rem; padding: 0 1rem; border-radius: 0.75rem; border: 1px solid rgba(255, 255, 255, 0.3); background: rgba(255, 255, 255, 0.1); color: #fff; font: inherit; }
+    button { height: 3rem; border: 0; border-radius: 1.5rem; background: #fff; color: #131015; font: inherit; font-weight: 600; cursor: pointer; }
+    button.quiet { background: none; color: #fff; text-decoration: underline; font-weight: 400; }
+    button:focus-visible, input:focus-visible { outline: 3px solid #ffcc05; outline-offset: 2px; }
+    .letters { font-size: 2.25rem; font-weight: 700; letter-spacing: 0.06em; color: #fff; text-align: center; padding: 1.25rem; border-radius: 1rem; background: rgba(255, 255, 255, 0.08); }
+    .error { color: #ffcc05; margin: 0.875rem 0 0; }
+    footer { margin-top: 3rem; font-size: 0.875rem; color: rgba(255, 255, 255, 0.65); }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="/logo.png" alt="Islam Channel" />
+    <div id="view"></div>
+    <p class="error" id="error" role="alert"></p>
+    <footer>Test page. Accounts made here are made up and stay on the computer that runs the TV app.</footer>
+  </main>
+  <script type="module" src="/dev/phone.js"></script>
+</body>
+</html>

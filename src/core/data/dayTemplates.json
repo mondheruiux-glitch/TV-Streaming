@@ -1,0 +1,213 @@
+[
+ [
+  {
+   "startMin": 0,
+   "endMin": 360,
+   "title": "Night Quran & Reflections",
+   "cat": "Quran & Reflections",
+   "presenter": "Reciters of the Haramain",
+   "showId": "qr-the-holy-quran",
+   "desc": "Overnight continuous recitation of the Holy Quran with tranquil verse translation."
+  },
+  {
+   "startMin": 360,
+   "endMin": 450,
+   "title": "Dawn Supplications & Fajr Reminders",
+   "cat": "Religion & Spirituality",
+   "presenter": "Sheikh Jasem",
+   "showId": "rs-ramadan-journeys",
+   "desc": "Morning athkar, Prophetic supplications, and quiet reflections to begin the day."
+  },
+  {
+   "startMin": 450,
+   "endMin": 540,
+   "title": "Exploring The Quran",
+   "cat": "Quran & Reflections",
+   "presenter": "Sheikh Saalim Al-Azhari",
+   "showId": "qr-exploring-the-quran",
+   "desc": "Foundational principles and contemplative approaches to learning the Holy Quran."
+  },
+  {
+   "startMin": 540,
+   "endMin": 630,
+   "title": "Voices of the Dawn",
+   "cat": "Quran & Reflections",
+   "presenter": "Studio Recitation",
+   "showId": "qr-melodies-of-the-quran",
+   "desc": "Live morning Quran recitation and classical maqamat reflections broadcast on Islam Channel."
+  },
+  {
+   "startMin": 630,
+   "endMin": 720,
+   "title": "Salaam Britain",
+   "cat": "Lifestyle & Community",
+   "presenter": "Morning Studio Team",
+   "showId": "lc-salaam-britain",
+   "desc": "Lively morning discussions covering community news, wellbeing, careers, and family life."
+  },
+  {
+   "startMin": 720,
+   "endMin": 810,
+   "title": "The Name I Need",
+   "cat": "Religion & Spirituality",
+   "presenter": "Dr. Omar Suleiman",
+   "showId": "rs-the-name-i-need",
+   "desc": "Discovering comfort, hope, and deeper connection through the 99 Names of Allah."
+  },
+  {
+   "startMin": 810,
+   "endMin": 900,
+   "title": "Islamic Civilisation",
+   "cat": "History & Seerah",
+   "presenter": "Chris Bambery",
+   "showId": "hs-islamic-civilisation",
+   "desc": "Tracing the enduring scientific, artistic, and scholarly legacy of Islamic heritage."
+  },
+  {
+   "startMin": 900,
+   "endMin": 990,
+   "title": "Food in the Quran",
+   "cat": "Food & Cooking",
+   "presenter": "Culinary Heritage",
+   "showId": "fc-food-in-the-quran",
+   "desc": "Exploring the wholesome ingredients, parables, and traditions mentioned in revelation."
+  },
+  {
+   "startMin": 990,
+   "endMin": 1080,
+   "title": "Oriental Scholars",
+   "cat": "Kids & Family",
+   "presenter": "Family Animation",
+   "showId": "kf-oriental-scholars",
+   "desc": "Animated journeys introducing young viewers to pioneers of the Islamic Golden Age."
+  },
+  {
+   "startMin": 1080,
+   "endMin": 1170,
+   "title": "Islam Channel News",
+   "cat": "News & Current Affairs",
+   "presenter": "News Desk",
+   "showId": "nc-islam-channel-news",
+   "desc": "Independent national and international headlines impacting Muslim communities worldwide."
+  },
+  {
+   "startMin": 1170,
+   "endMin": 1260,
+   "title": "The Halal Money Show",
+   "cat": "Business & Finance",
+   "presenter": "Ibrahim Khan",
+   "showId": "bf-the-halal-money-show",
+   "desc": "Practical guidance on ethical investing, Islamic finance, and household stewardship."
+  },
+  {
+   "startMin": 1260,
+   "endMin": 1350,
+   "title": "Commanders of the Faithful",
+   "cat": "Film & Drama",
+   "presenter": "Historical Drama",
+   "showId": "fd-commanders-of-the-faithful",
+   "desc": "Epic chronicle of leadership, justice, and resilience in early Islamic governance."
+  },
+  {
+   "startMin": 1350,
+   "endMin": 1440,
+   "title": "Mosques Around The World",
+   "cat": "Documentaries",
+   "presenter": "Global Architectural Series",
+   "showId": "doc-mosques-around-the-world",
+   "desc": "Evening documentary tour celebrating sacred architecture and living sanctuaries."
+  }
+ ],
+ [
+  {
+   "startMin": 0,
+   "endMin": 360,
+   "title": "Night Quran & Reflections",
+   "cat": "Quran & Reflections",
+   "presenter": "Reciters of the Haramain",
+   "showId": "qr-the-holy-quran",
+   "desc": "Overnight continuous recitation of the Holy Quran."
+  },
+  {
+   "startMin": 360,
+   "endMin": 480,
+   "title": "Conversations in the Quran",
+   "cat": "Quran & Reflections",
+   "presenter": "Sheikh Saalim Al-Azhari",
+   "showId": "qr-conversations-in-the-quran",
+   "desc": "Tracing prophetic dialogues chapter by chapter with clear reflection."
+  },
+  {
+   "startMin": 480,
+   "endMin": 600,
+   "title": "Salaam Britain",
+   "cat": "Lifestyle & Community",
+   "presenter": "Morning Studio Team",
+   "showId": "lc-salaam-britain",
+   "desc": "Community stories, health, education, and morning conversations."
+  },
+  {
+   "startMin": 600,
+   "endMin": 720,
+   "title": "Footsteps of Ibrahim",
+   "cat": "Hajj & Umrah",
+   "presenter": "Makkah & Madinah Desk",
+   "showId": "hu-footsteps-of-ibrahim-2026",
+   "desc": "Walking through the sacred milestones and spiritual legacy of pilgrimage."
+  },
+  {
+   "startMin": 720,
+   "endMin": 840,
+   "title": "The Today Show",
+   "cat": "News & Current Affairs",
+   "presenter": "Current Affairs Desk",
+   "showId": "nc-the-today-show",
+   "desc": "In-depth interviews on humanitarian work, community leadership, and policy."
+  },
+  {
+   "startMin": 840,
+   "endMin": 960,
+   "title": "Zayn & Zayna",
+   "cat": "Kids & Family",
+   "presenter": "Family Studio",
+   "showId": "kf-zayn-zayna",
+   "desc": "Warm animated storytelling celebrating kindness, manners, and curiosity."
+  },
+  {
+   "startMin": 960,
+   "endMin": 1080,
+   "title": "World Kitchen",
+   "cat": "Food & Cooking",
+   "presenter": "Guest Chefs",
+   "showId": "fc-world-kitchen",
+   "desc": "Heirloom dishes and culinary craft from kitchens across the Muslim world."
+  },
+  {
+   "startMin": 1080,
+   "endMin": 1200,
+   "title": "The Debate",
+   "cat": "News & Current Affairs",
+   "presenter": "Ajmal Masroor",
+   "showId": "nc-the-debate",
+   "desc": "Live panel debate dissecting pressing geopolitical and civic topics."
+  },
+  {
+   "startMin": 1200,
+   "endMin": 1320,
+   "title": "The Salahuddin Generation",
+   "cat": "Religion & Spirituality",
+   "presenter": "Dr. Hassan Elwan",
+   "showId": "rs-the-salahuddin-generation",
+   "desc": "Drawing timeless lessons on moral courage and unity from Islamic history."
+  },
+  {
+   "startMin": 1320,
+   "endMin": 1440,
+   "title": "The Final Legacy",
+   "cat": "Film & Drama",
+   "presenter": "Seerah Documentary",
+   "showId": "fd-the-final-legacy",
+   "desc": "Comprehensive chronicle of the Prophetic mission and its enduring light."
+  }
+ ]
+]

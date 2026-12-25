@@ -1,0 +1,4 @@
+.page { position: absolute; top: 7.5rem; left: 7rem; right: 0; bottom: 0; padding: 12rem var(--safe-x) 0 2rem; }
+.page h1 { font: 800 4rem/4.25rem var(--display); letter-spacing: -0.025em; }
+.page p { margin: 1.25rem 0 2.5rem; max-width: 50rem; color: var(--soft); }
+.row { display: grid; justify-content: start; }

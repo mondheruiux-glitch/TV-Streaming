@@ -1,0 +1,6 @@
+.cities { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem 1.25rem; margin-top: 2.5rem; }
+.city { display: flex; align-items: center; justify-content: space-between; height: 5.75rem; padding: 0 1.75rem; border-radius: var(--r-md); background: var(--surface-hi); }
+.city small { display: block; font-size: 1.5rem; line-height: 2rem; color: var(--muted); }
+.city svg { width: 1.75rem; height: 1.75rem; color: var(--brand); }
+.city[data-focused] { background: #fff; color: var(--ink); }
+.city[data-focused] small, .city[data-focused] svg { color: var(--ink); }

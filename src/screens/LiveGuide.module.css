@@ -1,0 +1,8 @@
+/* In layout the rows sit just below the screen's bottom edge, under the buttons, so Down always finds them. */
+.guide { position: absolute; top: 57rem; left: 2rem; right: 0; transition: transform var(--move); }
+.open { transform: translateY(-36rem); }
+.about { position: absolute; top: var(--safe-y); left: 2rem; width: 72rem; opacity: 0; transition: opacity var(--move); }
+.about.on { opacity: 1; }
+.about h2 { font: 800 3.5rem/4rem var(--display); letter-spacing: -0.025em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.about p { margin-top: 0.75rem; color: var(--soft); }
+.when { font-weight: 550; }

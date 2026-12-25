@@ -1,0 +1,54 @@
+@import '@fontsource-variable/geist';
+@import '@fontsource-variable/plus-jakarta-sans';
+
+:root {
+  --ink: #131015;
+  --surface: #1e1a22;
+  --surface-hi: #332c38;
+  --text: #ffffff;
+  --soft: rgba(255, 255, 255, 0.84);
+  --muted: rgba(255, 255, 255, 0.68);
+  --brand: #ffcc05;
+  --live: #f22949;
+
+  --safe-x: 6rem;
+  --safe-y: 3.375rem;
+  --page-x: 9rem; /* content edge on screens with the side menu */
+  --r-sm: 0.5rem;
+  --r-md: 0.75rem;
+  --r-lg: 1.25rem;
+
+  --ui: 'Geist Variable', system-ui, sans-serif;
+  --display: 'Plus Jakarta Sans Variable', system-ui, sans-serif;
+  --move: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+html, body { height: 100%; overflow: hidden; background: #000; }
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+  font: 400 1.75rem/2.5rem var(--ui);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* The TV picture: always 16:9, centred if the browser window is not. */
+#root {
+  position: relative;
+  flex: none;
+  width: 120rem;
+  height: 67.5rem;
+  overflow: hidden;
+  background: var(--ink);
+}
+
+[data-focusable] { outline: none; cursor: pointer; user-select: none; }
+img { display: block; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; }
+}

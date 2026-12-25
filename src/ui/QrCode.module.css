@@ -1,0 +1,2 @@
+/* Black on white, whatever is behind it: cameras need the contrast and the empty edge. */
+.code { display: block; border-radius: var(--r-lg); background: #fff; }

@@ -1,0 +1,32 @@
+/* Layout stays this narrow even when the labels are showing, so arrow keys always find the page to its right. */
+.menu { position: absolute; z-index: 6; top: 0; left: 0; bottom: 0; width: 7rem; }
+.shade {
+  position: absolute; top: 0; left: 0; bottom: 0; width: 58rem; pointer-events: none; opacity: 0;
+  background: linear-gradient(to right, var(--ink) 0, var(--ink) 38%, rgba(19, 16, 21, 0) 100%);
+  transition: opacity var(--move);
+}
+.open .shade { opacity: 1; }
+.logo { position: absolute; top: var(--safe-y); left: 3.375rem; width: 2.25rem; height: 2.875rem; overflow: hidden; }
+.logo img { height: 2.875rem; width: auto; max-width: none; }
+.open .logo { width: 12rem; }
+.list { position: absolute; top: 11.5rem; left: 2.5rem; display: grid; gap: 1rem; }
+.item {
+  position: relative; display: flex; align-items: center; width: 4rem; height: 4rem; padding-left: 1rem;
+  border-radius: 2rem; color: var(--muted); white-space: nowrap; font-weight: 550;
+}
+.open .item { width: 17rem; }
+.item svg { flex: none; width: 2rem; height: 2rem; }
+.label { margin-left: 1.25rem; opacity: 0; visibility: hidden; }
+.open .label { opacity: 1; visibility: visible; transition: opacity var(--move); }
+.selected { color: #fff; }
+.selected::before { content: ''; position: absolute; left: -0.875rem; top: 1rem; width: 0.25rem; height: 2rem; border-radius: 0.125rem; background: var(--brand); }
+.item[data-focused] { background: #fff; color: var(--ink); }
+
+/* Closed: icon, then the next prayer's name and time under it. Open: one line like the others, with that as a second line. */
+.prayer { position: absolute; left: 2.5rem; bottom: var(--safe-y); }
+.prayer .item { height: 8rem; align-items: flex-start; padding-top: 0.75rem; }
+.open .prayer .item { height: 5.75rem; align-items: center; padding-top: 0; border-radius: 1.5rem; }
+.next { position: absolute; top: 3.25rem; left: -1.5rem; width: 7rem; display: grid; justify-items: center; font-size: 1.5rem; line-height: 2rem; font-weight: 450; font-variant-numeric: tabular-nums; }
+.next b { font-weight: 650; color: #fff; }
+.open .next { visibility: hidden; }
+.label small { display: block; font-size: 1.5rem; line-height: 1.875rem; font-weight: 450; }

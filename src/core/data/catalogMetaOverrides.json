@@ -1,0 +1,416 @@
+{
+ "qr-the-holy-quran": {
+  "mediaType": "Series",
+  "year": "2026",
+  "episodeCount": 26,
+  "durationMins": 48
+ },
+ "qr-conversations-in-the-quran": {
+  "mediaType": "Series",
+  "year": "2026",
+  "episodeCount": 29,
+  "durationMins": 48
+ },
+ "qr-exploring-the-quran": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 14,
+  "durationMins": 38
+ },
+ "qr-melodies-of-the-quran": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 55,
+  "durationMins": 48
+ },
+ "qr-places-in-the-quran": {
+  "mediaType": "Series",
+  "year": "2025",
+  "episodeCount": 19,
+  "durationMins": 38
+ },
+ "rs-the-name-i-need": {
+  "mediaType": "Series",
+  "year": "2026",
+  "episodeCount": 29,
+  "durationMins": 32,
+  "footPrimary": "29 Episodes"
+ },
+ "rs-5-pillars-pop-quiz": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 20,
+  "durationMins": 38
+ },
+ "rs-national-qira-ah-competition": {
+  "mediaType": "Show",
+  "year": "2026",
+  "episodeCount": 20,
+  "durationMins": 38
+ },
+ "rs-the-salahuddin-generation": {
+  "mediaType": "Series",
+  "year": "2026",
+  "episodeCount": 11,
+  "durationMins": 38
+ },
+ "rs-ramadan-journeys": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 25,
+  "durationMins": 48
+ },
+ "rs-the-prophets-pbuh-ramadan": {
+  "mediaType": "Series",
+  "year": "2025",
+  "episodeCount": 16,
+  "durationMins": 38
+ },
+ "hu-live-hajj-2026": {
+  "mediaType": "Show",
+  "year": "2026",
+  "episodeCount": 24,
+  "durationMins": 48
+ },
+ "hu-footsteps-of-ibrahim-2026": {
+  "mediaType": "Documentary",
+  "year": "2026",
+  "episodeCount": 22,
+  "durationMins": 46
+ },
+ "hu-hajj-journey-of-a-lifetime": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 11,
+  "durationMins": 38
+ },
+ "hu-virtues-of-dhul-hijjah": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 10,
+  "durationMins": 38
+ },
+ "hu-5-pillars-hajj-special": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 8,
+  "durationMins": 28
+ },
+ "hu-footsteps-of-ibrahim-2024": {
+  "mediaType": "Documentary",
+  "year": "2024",
+  "episodeCount": 21,
+  "durationMins": 48
+ },
+ "show-omar": {
+  "mediaType": "Series",
+  "year": "2025",
+  "episodeCount": 31,
+  "durationMins": 46
+ },
+ "show-men-prophet": {
+  "mediaType": "Series",
+  "year": "2025",
+  "episodeCount": 59,
+  "durationMins": 42
+ },
+ "hs-immortals-in-memory": {
+  "mediaType": "Series",
+  "year": "2025",
+  "episodeCount": 6,
+  "durationMins": 28
+ },
+ "hs-history": {
+  "mediaType": "Movie",
+  "year": "2024",
+  "episodeCount": 1,
+  "durationMins": 52,
+  "footPrimary": "Feature Film · 52 min"
+ },
+ "hs-lawrence-of-arabia-s-war": {
+  "mediaType": "Movie",
+  "year": "2024",
+  "episodeCount": 1,
+  "durationMins": 52,
+  "footPrimary": "Feature Film · 52 min"
+ },
+ "hs-islamic-civilisation": {
+  "mediaType": "Series",
+  "year": "2024",
+  "episodeCount": 5,
+  "durationMins": 28
+ },
+ "hs-the-battle-of-badr": {
+  "mediaType": "Movie",
+  "year": "2025",
+  "episodeCount": 1,
+  "durationMins": 52,
+  "footPrimary": "Feature Film · 52 min"
+ },
+ "hs-the-conquest-of-makkah": {
+  "mediaType": "Movie",
+  "year": "2025",
+  "episodeCount": 1,
+  "durationMins": 52,
+  "footPrimary": "Feature Film · 52 min"
+ },
+ "doc-the-muslim-farmer": {
+  "mediaType": "Documentary",
+  "year": "2025",
+  "episodeCount": 4,
+  "durationMins": 28
+ },
+ "doc-from-palestine": {
+  "mediaType": "Documentary",
+  "year": "2025",
+  "episodeCount": 15,
+  "durationMins": 38
+ },
+ "doc-eye-on-india": {
+  "mediaType": "Documentary",
+  "year": "2025",
+  "episodeCount": 4,
+  "durationMins": 28
+ },
+ "doc-the-colour-of-memory-reviving-ph": {
+  "mediaType": "Documentary",
+  "year": "2025",
+  "episodeCount": 1,
+  "durationMins": 52,
+  "footPrimary": "Documentary Film · 52 min"
+ },
+ "doc-mosques-around-the-world": {
+  "mediaType": "Documentary",
+  "year": "2025",
+  "episodeCount": 13,
+  "durationMins": 45
+ },
+ "doc-the-cities-of-faith": {
+  "mediaType": "Documentary",
+  "year": "2025",
+  "episodeCount": 15,
+  "durationMins": 38
+ },
+ "fd-the-chronicles-of-ibrahim": {
+  "mediaType": "Series",
+  "year": "2025",
+  "episodeCount": 14,
+  "durationMins": 46
+ },
+ "fd-commanders-of-the-faithful": {
+  "mediaType": "Series",
+  "year": "2026",
+  "episodeCount": 26,
+  "durationMins": 48
+ },
+ "fd-the-great-judges": {
+  "mediaType": "Series",
+  "year": "2025",
+  "episodeCount": 22,
+  "durationMins": 48
+ },
+ "fd-the-final-legacy": {
+  "mediaType": "Series",
+  "year": "2026",
+  "episodeCount": 58,
+  "durationMins": 54
+ },
+ "fd-the-chronicles-of-musa": {
+  "mediaType": "Series",
+  "year": "2025",
+  "episodeCount": 30,
+  "durationMins": 48
+ },
+ "fd-inspiration": {
+  "mediaType": "Series",
+  "year": "2025",
+  "episodeCount": 18,
+  "durationMins": 38
+ },
+ "nc-analysis": {
+  "mediaType": "Show",
+  "year": "2026",
+  "episodeCount": 93,
+  "durationMins": 48
+ },
+ "nc-uk-local-elections-london-decide": {
+  "mediaType": "Movie",
+  "year": "2025",
+  "episodeCount": 1,
+  "durationMins": 52,
+  "footPrimary": "Special Film · 52 min"
+ },
+ "nc-islam-channel-news": {
+  "mediaType": "Show",
+  "year": "2026",
+  "episodeCount": 191,
+  "durationMins": 48
+ },
+ "nc-newstalk": {
+  "mediaType": "Show",
+  "year": "2024",
+  "episodeCount": 3,
+  "durationMins": 28
+ },
+ "nc-the-debate": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 15,
+  "durationMins": 38
+ },
+ "nc-the-today-show": {
+  "mediaType": "Show",
+  "year": "2026",
+  "episodeCount": 44,
+  "durationMins": 48
+ },
+ "lc-street-challenge": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 6,
+  "durationMins": 28
+ },
+ "lc-young-muslim-writers-awards-25": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 9,
+  "durationMins": 38
+ },
+ "lc-ramadan-in-the-islamic-world": {
+  "mediaType": "Show",
+  "year": "2026",
+  "episodeCount": 29,
+  "durationMins": 48
+ },
+ "lc-the-muslim-bookshelf": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 4,
+  "durationMins": 28
+ },
+ "lc-salaam-britain": {
+  "mediaType": "Show",
+  "year": "2026",
+  "episodeCount": 511,
+  "durationMins": 48
+ },
+ "lc-travel-with-me": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 6,
+  "durationMins": 28
+ },
+ "bf-islam-channel-business-awards-20": {
+  "mediaType": "Movie",
+  "year": "2024",
+  "episodeCount": 1,
+  "durationMins": 52,
+  "footPrimary": "Gala Film · 52 min"
+ },
+ "bf-the-halal-money-show": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 7,
+  "durationMins": 28
+ },
+ "bf-islamic-finance-jargon-buster": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 12,
+  "durationMins": 38
+ },
+ "bf-the-islamic-economy": {
+  "mediaType": "Documentary",
+  "year": "2024",
+  "episodeCount": 1,
+  "durationMins": 52,
+  "footPrimary": "Documentary Film · 52 min"
+ },
+ "bf-commodities": {
+  "mediaType": "Documentary",
+  "year": "2024",
+  "episodeCount": 1,
+  "durationMins": 52,
+  "footPrimary": "Documentary Film · 52 min"
+ },
+ "bf-the-islamic-finance-show": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 6,
+  "durationMins": 28
+ },
+ "fc-cooking-outdoors": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 30,
+  "durationMins": 48
+ },
+ "fc-food-in-the-quran": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 3,
+  "durationMins": 28
+ },
+ "fc-world-kitchen": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 6,
+  "durationMins": 28
+ },
+ "fc-haloodies": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 7,
+  "durationMins": 28
+ },
+ "fc-for-the-love-of-food": {
+  "mediaType": "Show",
+  "year": "2024",
+  "episodeCount": 5,
+  "durationMins": 28
+ },
+ "fc-come-iftar-with-me": {
+  "mediaType": "Show",
+  "year": "2026",
+  "episodeCount": 20,
+  "durationMins": 38
+ },
+ "kf-oriental-scholars": {
+  "mediaType": "Series",
+  "year": "2025",
+  "episodeCount": 15,
+  "durationMins": 38
+ },
+ "kf-ibn-battuta": {
+  "mediaType": "Series",
+  "year": "2025",
+  "episodeCount": 30,
+  "durationMins": 48
+ },
+ "kf-5-pillars-pop-quiz": {
+  "mediaType": "Show",
+  "year": "2025",
+  "episodeCount": 20,
+  "durationMins": 38
+ },
+ "kf-team-noon": {
+  "mediaType": "Series",
+  "year": "2026",
+  "episodeCount": 20,
+  "durationMins": 24,
+  "footPrimary": "20 Episodes"
+ },
+ "kf-zayn-zayna": {
+  "mediaType": "Series",
+  "year": "2025",
+  "episodeCount": 9,
+  "durationMins": 38
+ },
+ "kf-bilal-a-new-breed-of-hero": {
+  "mediaType": "Movie",
+  "year": "2018",
+  "episodeCount": 1,
+  "durationMins": 105,
+  "footPrimary": "Feature Film · 1h 45m"
+ }
+}

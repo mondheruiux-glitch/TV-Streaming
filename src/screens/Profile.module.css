@@ -1,0 +1,15 @@
+.content { position: absolute; top: 0; left: 7rem; right: 0; bottom: 0; }
+.title { position: absolute; top: var(--safe-y); left: 2rem; font: 800 3rem/3.5rem var(--display); letter-spacing: -0.02em; }
+.me { position: absolute; top: 9.5rem; left: 2rem; width: 58rem; }
+.who { display: grid; grid-template-columns: 8rem 1fr; align-items: center; gap: 2rem; }
+.initials { width: 8rem; height: 8rem; border-radius: 50%; background: var(--surface-hi); text-align: center; font: 700 3rem/8rem var(--display); }
+.who h2 { font: 800 3.5rem/4rem var(--display); letter-spacing: -0.025em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.who p { margin-top: 0.25rem; color: var(--soft); }
+.info { margin: 3rem 0 0; }
+.info div { display: grid; grid-template-columns: 18rem 1fr; padding: 1.375rem 0; border-top: 0.0625rem solid rgba(255, 255, 255, 0.16); }
+.info dt { color: var(--muted); }
+.info dd { margin: 0; font-weight: 550; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.actions { display: grid; grid-auto-flow: column; justify-content: start; gap: 1.25rem; margin-top: 2rem; }
+.edit { position: absolute; top: 9.5rem; right: var(--safe-x); width: 38rem; padding: 3rem; border-radius: 2rem; background: var(--surface); }
+.edit h2 { margin-top: 2rem; font-size: 2.25rem; line-height: 2.75rem; font-weight: 600; }
+.edit p { margin-top: 0.75rem; color: var(--soft); }

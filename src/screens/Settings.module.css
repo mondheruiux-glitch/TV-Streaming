@@ -1,0 +1,17 @@
+.content { position: absolute; top: 0; left: 7rem; right: 0; bottom: 0; }
+.title { position: absolute; top: var(--safe-y); left: 2rem; font: 800 3rem/3.5rem var(--display); letter-spacing: -0.02em; }
+.rows { position: absolute; top: 9.5rem; left: 2rem; width: 56rem; display: grid; gap: 1rem; }
+.row { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2rem; padding: 1.5rem 2rem; border-radius: var(--r-lg); background: var(--surface); }
+.row b { display: block; font-weight: 600; }
+.row small { display: block; margin-top: 0.25rem; font-size: 1.5rem; line-height: 2rem; color: var(--muted); }
+.value { display: grid; grid-auto-flow: column; align-items: center; gap: 1rem; font-weight: 600; }
+.track { width: 4.5rem; height: 2.5rem; padding: 0.25rem; border-radius: 1.25rem; background: rgba(255, 255, 255, 0.24); }
+.track::after { content: ''; display: block; width: 2rem; height: 2rem; border-radius: 50%; background: #fff; transition: transform var(--move); }
+.on { background: var(--brand); }
+.on::after { background: var(--ink); transform: translateX(2rem); }
+.row[data-focused] { background: #fff; color: var(--ink); }
+.row[data-focused] small { color: rgba(19, 16, 21, 0.72); }
+.row[data-focused] .track:not(.on) { background: rgba(19, 16, 21, 0.4); }
+.example { position: absolute; top: 9.5rem; left: 63rem; transition: opacity var(--move); }
+.example > p { margin-bottom: 1rem; font-size: 1.5rem; line-height: 2rem; color: var(--muted); }
+.off { opacity: 0.4; }

@@ -1,0 +1,883 @@
+[
+ {
+  "id": "quran-reflections",
+  "title": "Quran & Reflections",
+  "description": "Contemplative recitations, surah studies, and guided verse-by-verse reflections.",
+  "items": [
+   {
+    "id": "qr-the-holy-quran",
+    "posterTitle": "The Holy Quran",
+    "title": "The Holy Quran",
+    "summary": "Recitation of the holy Quran Juz by Juz.",
+    "detail": "Quran & Reflections · Islam Channel",
+    "footPrimary": "26 Episodes",
+    "footCategory": "Quran & Reflections",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/the-holy-quran.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "qr-conversations-in-the-quran",
+    "posterTitle": "Conversations in the Quran",
+    "title": "Conversations in the Quran",
+    "summary": "Explore the Quran with Sheikh Saalim Al-Azhari, one conversation per chapter. Conversation between Musa and the magicians, Allah (SWT) and Ibrahim (AS), Isa (AS) and his companions.",
+    "detail": "Quran & Reflections · Islam Channel",
+    "footPrimary": "29 Episodes",
+    "footCategory": "Quran & Reflections",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/conversations-in-the-quran.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "qr-exploring-the-quran",
+    "posterTitle": "Exploring The Quran",
+    "title": "Exploring The Quran",
+    "summary": "The show that looks into the principles of learning the Quran.",
+    "detail": "Quran & Reflections · Islam Channel",
+    "footPrimary": "14 Episodes",
+    "footCategory": "Quran & Reflections",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/exploring-the-quran.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "qr-melodies-of-the-quran",
+    "posterTitle": "Melodies of the Quran",
+    "title": "Melodies of the Quran",
+    "summary": "The best Qari's from Egypt beautifully demonstrate the various ways the Quran can be recited through their powerful recitation of inspirational verses.",
+    "detail": "Quran & Reflections · Islam Channel",
+    "footPrimary": "55 Episodes",
+    "footCategory": "Quran & Reflections",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/melodies-of-the-quran.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "qr-places-in-the-quran",
+    "posterTitle": "Places in The Quran",
+    "title": "Places in The Quran",
+    "summary": "The series continues by exploring more cities mentioned in the Qur’an, providing deeper context about their historical background and the communities associated with them. It connects Qur’anic verses with clear and reflective commentary to highlight key moral and spiritual lessons.",
+    "detail": "Quran & Reflections · Islam Channel",
+    "footPrimary": "19 Episodes",
+    "footCategory": "Quran & Reflections",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/places-in-the-quran.jpg",
+    "crop": "center center"
+   }
+  ]
+ },
+ {
+  "id": "religion-spirituality",
+  "title": "Religion & Spirituality",
+  "description": "Quiet lectures and heartfelt reminders on character, worship, and inner peace.",
+  "items": [
+   {
+    "id": "rs-the-name-i-need",
+    "posterTitle": "The Name I Need",
+    "title": "The Name I Need",
+    "summary": "Join Dr. Omar Suleiman on a moving journey through the 99 Names of Allah-discovering comfort, hope, and a deeper connection with the Divine in every name.",
+    "detail": "Religion & Spirituality · Islam Channel",
+    "footPrimary": "6 Episodes",
+    "footCategory": "Religion & Spirituality",
+    "durationMins": 28,
+    "image": "/assets/islamchannel/shows/the-name-i-need.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "rs-5-pillars-pop-quiz",
+    "posterTitle": "5 Pillars Pop Quiz",
+    "title": "5 Pillars Pop Quiz",
+    "summary": "Boost your Islamic knowledge while enjoying an exciting, family-friendly quiz show. 5 Pillars Pop Quiz features five levels that put contestants’ understanding of the deen to the test. A perfect blend of entertainment and education, it invites everyone at home to participate.",
+    "detail": "Religion & Spirituality · Islam Channel",
+    "footPrimary": "20 Episodes",
+    "footCategory": "Religion & Spirituality",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/5-pillars-pop-quiz.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "rs-national-qira-ah-competition",
+    "posterTitle": "National Qira’ah Competition",
+    "title": "National Qira’ah Competition",
+    "summary": "National Qira'ah Competition aims to find the best UK reciter. Each day of ramadan, one winner, impressing the judges going through the rounds to reach the finals for 2026.",
+    "detail": "Religion & Spirituality · Islam Channel",
+    "footPrimary": "20 Episodes",
+    "footCategory": "Religion & Spirituality",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/national-qira-ah-competition.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "rs-the-salahuddin-generation",
+    "posterTitle": "The Salahuddin Generation",
+    "title": "The Salahuddin Generation",
+    "summary": "Dr. Hassan Elwan uncovers the heroes who shaped an era-where pen empowered sword and unity forged honor. A riveting call to inspire the next Salahuddin Generation",
+    "detail": "Religion & Spirituality · Islam Channel",
+    "footPrimary": "11 Episodes",
+    "footCategory": "Religion & Spirituality",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/the-salahuddin-generation.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "rs-ramadan-journeys",
+    "posterTitle": "Ramadan Journeys",
+    "title": "Ramadan Journeys",
+    "summary": "In the season finale, Sheikh Jasem reflects on carrying Ramadan’s lessons beyond the month itself. Through heartfelt reminders, he invites viewers to preserve the spiritual momentum and continue their journey of faith all year long.",
+    "detail": "Religion & Spirituality · Islam Channel",
+    "footPrimary": "25 Episodes",
+    "footCategory": "Religion & Spirituality",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/ramadan-journeys.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "rs-the-prophets-pbuh-ramadan",
+    "posterTitle": "The Prophets (pbuh) Ramadan",
+    "title": "The Prophets (pbuh) Ramadan",
+    "summary": "In this final episode we learn that our two Eids are a superior replacement of previous festivals. We encouraged to give each other gifts to increase love between us. We are recommended to fast at least six days of Shawwal after Eid al-Fitr to gain the reward of a whole year of fasting! We are urged to continue the good habits we have developed in Ramadan and pray that our fasting and Qur'an recitation will intercede for us on the Day of Judgement in-sha-Allah!",
+    "detail": "Religion & Spirituality · Islam Channel",
+    "footPrimary": "16 Episodes",
+    "footCategory": "Religion & Spirituality",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/the-prophets-pbuh-ramadan.jpg",
+    "crop": "center center"
+   }
+  ]
+ },
+ {
+  "id": "hajj-umrah",
+  "title": "Hajj & Umrah",
+  "description": "Sacred pilgrimage journeys, rituals, and luminous stories from Makkah and Madinah.",
+  "items": [
+   {
+    "id": "hu-live-hajj-2026",
+    "posterTitle": "Live Hajj 2026",
+    "title": "Live Hajj 2026",
+    "summary": "Live Hajj 2026",
+    "detail": "Hajj & Umrah · Islam Channel",
+    "footPrimary": "24 Episodes",
+    "footCategory": "Hajj & Umrah",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/live-hajj-2026.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "hu-footsteps-of-ibrahim-2026",
+    "posterTitle": "Footsteps of Ibrahim 2026",
+    "title": "Footsteps of Ibrahim 2026",
+    "summary": "Footsteps of Ibrahim",
+    "detail": "Hajj & Umrah · Islam Channel",
+    "footPrimary": "22 Episodes",
+    "footCategory": "Hajj & Umrah",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/footsteps-of-ibrahim-2026.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "hu-hajj-journey-of-a-lifetime",
+    "posterTitle": "Hajj Journey Of A Lifetime",
+    "title": "Hajj Journey Of A Lifetime",
+    "summary": "Join Shaykh Shaqur Rehman as he takes us through how the journey of Hajj should transform our hearts, souls and minds to become better worshippers of Allah.",
+    "detail": "Hajj & Umrah · Islam Channel",
+    "footPrimary": "11 Episodes",
+    "footCategory": "Hajj & Umrah",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/hajj-journey-of-a-lifetime.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "hu-virtues-of-dhul-hijjah",
+    "posterTitle": "Virtues of Dhul Hijjah",
+    "title": "Virtues of Dhul Hijjah",
+    "summary": "A concluding reflection on Dhul Hijjah, summarising its lessons and guiding viewers on carrying the spirit of sacrifice, generosity, and faith beyond the season.",
+    "detail": "Hajj & Umrah · Islam Channel",
+    "footPrimary": "10 Episodes",
+    "footCategory": "Hajj & Umrah",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/virtues-of-dhul-hijjah.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "hu-5-pillars-hajj-special",
+    "posterTitle": "5 Pillars Hajj Special",
+    "title": "5 Pillars Hajj Special",
+    "summary": "The 5 Pillars Game Show: Hajj Edition puts teams of two to the ultimate test of knowledge and creativity around the Pillar of Hajj.",
+    "detail": "Hajj & Umrah · Islam Channel",
+    "footPrimary": "8 Episodes",
+    "footCategory": "Hajj & Umrah",
+    "durationMins": 28,
+    "image": "/assets/islamchannel/shows/5-pillars-hajj-special.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "hu-footsteps-of-ibrahim-2024",
+    "posterTitle": "Footsteps of Ibrahim 2024",
+    "title": "Footsteps of Ibrahim 2024",
+    "summary": "With exclusive access to Saudi Arabia's holy sites in Madinah, Makkah, Arafah and Mina, Islam Channel follows the daily experiences of pilgrims.",
+    "detail": "Hajj & Umrah · Islam Channel",
+    "footPrimary": "21 Episodes",
+    "footCategory": "Hajj & Umrah",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/footsteps-of-ibrahim-2024.jpg",
+    "crop": "center center"
+   }
+  ]
+ },
+ {
+  "id": "history-seerah",
+  "title": "History & Seerah",
+  "description": "Chronicles of Prophetic history, classical scholars, and enduring civilizations.",
+  "items": [
+   {
+    "id": "show-omar",
+    "posterTitle": "Omar",
+    "title": "Omar",
+    "summary": "Acclaimed historical drama based on the life of Omar Ibn Al-Khattab (may Allah be pleased with him), the second Caliph, before and after he embraced Islam.",
+    "detail": "History & Seerah · Islam Channel",
+    "footPrimary": "31 Episodes",
+    "footCategory": "History & Seerah",
+    "durationMins": 46,
+    "image": "/assets/islamchannel/shows/omar.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "show-men-prophet",
+    "posterTitle": "Men Around The Prophet",
+    "title": "Men Around The Prophet",
+    "summary": "Stories of the great companions who took on the responsibility of upholding and honouring their faith across generations.",
+    "detail": "History & Seerah · Islam Channel",
+    "footPrimary": "59 Episodes",
+    "footCategory": "History & Seerah",
+    "durationMins": 42,
+    "image": "/assets/islamchannel/shows/men-around-the-prophet.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "hs-immortals-in-memory",
+    "posterTitle": "Immortals In Memory",
+    "title": "Immortals In Memory",
+    "summary": "Immortals In Memory: Diving into the histpry of prominent Muslim figures and their legacy.",
+    "detail": "History & Seerah · Islam Channel",
+    "footPrimary": "6 Episodes",
+    "footCategory": "History & Seerah",
+    "durationMins": 28,
+    "image": "/assets/islamchannel/shows/immortals-in-memory.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "hs-history",
+    "posterTitle": "History",
+    "title": "History",
+    "summary": "Ethiopia has been known as a land of mystery spirituality. The story of the first migration, the ruler Najaashi the scared city of Harar. Dr. Hakim Quick explores the African history.",
+    "detail": "History & Seerah · Islam Channel",
+    "footPrimary": "1 Episode",
+    "footCategory": "History & Seerah",
+    "durationMins": 52,
+    "image": "/assets/islamchannel/shows/history.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "hs-lawrence-of-arabia-s-war",
+    "posterTitle": "Lawrence Of Arabia's War",
+    "title": "Lawrence Of Arabia's War",
+    "summary": "The Arabs, The British and the Making of the Middle East 1914-1918. Today’s Middle East was forged largely by Britain in the course of World War One. We talk to Neil Faulkner, author of ‘Lawrence of Arabia's War’ about those events which echo down into today.",
+    "detail": "History & Seerah · Islam Channel",
+    "footPrimary": "1 Episode",
+    "footCategory": "History & Seerah",
+    "durationMins": 52,
+    "image": "/assets/islamchannel/shows/lawrence-of-arabia-s-war.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "hs-islamic-civilisation",
+    "posterTitle": "Islamic Civilisation",
+    "title": "Islamic Civilisation",
+    "summary": "Chris Bambery examines the history and modern-day impact of Islamic inventions; from cartography, universities and hospitals, to art, gardening and hygiene.",
+    "detail": "History & Seerah · Islam Channel",
+    "footPrimary": "5 Episodes",
+    "footCategory": "History & Seerah",
+    "durationMins": 28,
+    "image": "/assets/islamchannel/shows/islamic-civilisation.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "hs-the-battle-of-badr",
+    "posterTitle": "The Battle of Badr",
+    "title": "The Battle of Badr",
+    "summary": "The Battle of Badr, also referred to as The Day of the Criterion in the Quran, was fought on Tuesday, 17th of Ramadan, near the present-day city of Badr.Learn about the history and significance of this important event.",
+    "detail": "History & Seerah · Islam Channel",
+    "footPrimary": "1 Episode",
+    "footCategory": "History & Seerah",
+    "durationMins": 52,
+    "image": "/assets/islamchannel/shows/the-battle-of-badr.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "hs-the-conquest-of-makkah",
+    "posterTitle": "The Conquest of Makkah",
+    "title": "The Conquest of Makkah",
+    "summary": "The conquest of Makkah is the day of the greatest conquest. It is the day when Muslims entered Makkah from all four corners on the 20th of Ramadan, in the eighth year after the Prophets migration (Hijrah).Learn about the history and significance of this important event.",
+    "detail": "History & Seerah · Islam Channel",
+    "footPrimary": "1 Episode",
+    "footCategory": "History & Seerah",
+    "durationMins": 52,
+    "image": "/assets/islamchannel/shows/the-conquest-of-makkah.jpg",
+    "crop": "center center"
+   }
+  ]
+ },
+ {
+  "id": "documentaries",
+  "title": "Documentaries",
+  "description": "Feature-length investigations and intimate portraits from across the Muslim world.",
+  "items": [
+   {
+    "id": "doc-the-muslim-farmer",
+    "posterTitle": "The Muslim Farmer",
+    "title": "The Muslim Farmer",
+    "summary": "Join us on Harmony Farm for the series finale as the guests arrive and dive into a fun-packed day, from a reptile show and sourdough bread-making with Elif to slow-cooked lamb and air rifle shooting. Enjoy a quiet, heartfelt campfire moment with my brother as we reflect on life and healing on the farm. Celebrate the joys of farm life, traditional skills, and outdoor cooking in this unforgettable final episode!",
+    "detail": "Documentaries · Islam Channel",
+    "footPrimary": "4 Episodes",
+    "footCategory": "Documentaries",
+    "durationMins": 28,
+    "image": "/assets/islamchannel/shows/the-muslim-farmer.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "doc-from-palestine",
+    "posterTitle": "From Palestine",
+    "title": "From Palestine",
+    "summary": "The mosques of Palestine, are among the most important mosques in the world, with their construction starting immediately after the Islamic conquest during the reign of Caliph Umar ibn Al-Khattab. Over time, stones and plaster were used in the construction of the mosque's walls, courtyards, and columns. With time the number of mosques present in the country would increase, and during the Umayyad Caliphate, there would be a wave of diversity in their structural appearance.",
+    "detail": "Documentaries · Islam Channel",
+    "footPrimary": "15 Episodes",
+    "footCategory": "Documentaries",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/from-palestine.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "doc-eye-on-india",
+    "posterTitle": "Eye on India",
+    "title": "Eye on India",
+    "summary": "The fourth episode of Eye on India discusses rising unemployment, disruption of Muslim prayers, hijab ban and the opposition’s unity march.",
+    "detail": "Documentaries · Islam Channel",
+    "footPrimary": "4 Episodes",
+    "footCategory": "Documentaries",
+    "durationMins": 28,
+    "image": "/assets/islamchannel/shows/eye-on-india.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "doc-the-colour-of-memory-reviving-ph",
+    "posterTitle": "The Colour of Memory: Reviving Photographs of Hiroshima Survivors",
+    "title": "The Colour of Memory: Reviving Photographs of Hiroshima Survivors",
+    "summary": "Over the years, many atomic bomb survivors (hibakusha) have overcome hatred and sadness, and now hope that human beings should never repeat the same mistakes. Through dialogue with survivors, researching past documentary records and the use of AI technology, Ms. Niwata carefully revives the monochrome photos as she spreads the hope of peace in a nuclear weapons-free world.",
+    "detail": "Documentaries · Islam Channel",
+    "footPrimary": "1 Episode",
+    "footCategory": "Documentaries",
+    "durationMins": 52,
+    "image": "/assets/islamchannel/shows/the-colour-of-memory-reviving-photographs-of-hir.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "doc-mosques-around-the-world",
+    "posterTitle": "Mosques Around The World",
+    "title": "Mosques Around The World",
+    "summary": "Discover the most beautiful mosques in the world, from Europe to Africa to the Middle East.",
+    "detail": "Documentaries · Islam Channel",
+    "footPrimary": "13 Episodes",
+    "footCategory": "Documentaries",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/mosques-around-the-world.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "doc-the-cities-of-faith",
+    "posterTitle": "The Cities Of Faith",
+    "title": "The Cities Of Faith",
+    "summary": "Exploring many different cities that constitute Allah's most beloved parts of the world.",
+    "detail": "Documentaries · Islam Channel",
+    "footPrimary": "15 Episodes",
+    "footCategory": "Documentaries",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/the-cities-of-faith.jpg",
+    "crop": "center center"
+   }
+  ]
+ },
+ {
+  "id": "film-drama",
+  "title": "Film & Drama",
+  "description": "Acclaimed historical dramas, moral tales, and award-winning independent cinema.",
+  "items": [
+   {
+    "id": "fd-the-chronicles-of-ibrahim",
+    "posterTitle": "The Chronicles Of Ibrahim",
+    "title": "The Chronicles Of Ibrahim",
+    "summary": "Ibrahim (AS) and Ismail (AS) construct the Kaaba, raising its foundations in humble worship and establishing a sanctuary for humanity.",
+    "detail": "Film & Drama · Islam Channel",
+    "footPrimary": "14 Episodes",
+    "footCategory": "Film & Drama",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/the-chronicles-of-ibrahim.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "fd-commanders-of-the-faithful",
+    "posterTitle": "Commanders of the Faithful",
+    "title": "Commanders of the Faithful",
+    "summary": "Managing scale, diversity, and security tests the limits of the expanding state.",
+    "detail": "Film & Drama · Islam Channel",
+    "footPrimary": "26 Episodes",
+    "footCategory": "Film & Drama",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/commanders-of-the-faithful.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "fd-the-great-judges",
+    "posterTitle": "The Great Judges",
+    "title": "The Great Judges",
+    "summary": "The series shifts to the life of Judge Ibn Daqiq al Eid, born during his parents’ pilgrimage and raised in an atmosphere of scholarship and piety. He travels through Cairo, Damascus, Hijaz, and Alexandria, studying under major scholars before returning to Qus with deep knowledge in jurisprudence and hadith.",
+    "detail": "Film & Drama · Islam Channel",
+    "footPrimary": "22 Episodes",
+    "footCategory": "Film & Drama",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/the-great-judges.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "fd-the-final-legacy",
+    "posterTitle": "The Final Legacy",
+    "title": "The Final Legacy",
+    "summary": "Documentary series about the life of the Prophet Muhammad (SAW) from the inception of his prophethood, covering his noble champions and the spread of Islam through the world.",
+    "detail": "Film & Drama · Islam Channel",
+    "footPrimary": "58 Episodes",
+    "footCategory": "Film & Drama",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/the-final-legacy.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "fd-the-chronicles-of-musa",
+    "posterTitle": "The Chronicles of Musa",
+    "title": "The Chronicles of Musa",
+    "summary": "Animated chronicles of the Prophet Musa (AS).",
+    "detail": "Film & Drama · Islam Channel",
+    "footPrimary": "30 Episodes",
+    "footCategory": "Film & Drama",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/the-chronicles-of-musa.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "fd-inspiration",
+    "posterTitle": "Inspiration",
+    "title": "Inspiration",
+    "summary": "An acclaimed mini-film series exploring the life of the Prophet Muhammad (SAW) starring Sheikh Omar Suleiman and Mohammad Zeyara.",
+    "detail": "Film & Drama · Islam Channel",
+    "footPrimary": "18 Episodes",
+    "footCategory": "Film & Drama",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/inspiration.jpg",
+    "crop": "center center"
+   }
+  ]
+ },
+ {
+  "id": "news-current-affairs",
+  "title": "News & Current Affairs",
+  "description": "Independent journalism, live studio analysis, and global Muslim perspectives.",
+  "items": [
+   {
+    "id": "nc-analysis",
+    "posterTitle": "Analysis",
+    "title": "Analysis",
+    "summary": "Current affairs programme, we delve into the intricate world of global geopolitics with a keen focus on the United Kingdom.",
+    "detail": "News & Current Affairs · Islam Channel",
+    "footPrimary": "93 Episodes",
+    "footCategory": "News & Current Affairs",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/analysis.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "nc-uk-local-elections-london-decide",
+    "posterTitle": "UK Local Elections: London Decides",
+    "title": "UK Local Elections: London Decides",
+    "summary": "London Decides hears from Londoners as the UK Local Elections unfold, with key issues like housing, crime, transport, and the cost of living at stake across the capital's boroughs.",
+    "detail": "News & Current Affairs · Islam Channel",
+    "footPrimary": "1 Episode",
+    "footCategory": "News & Current Affairs",
+    "durationMins": 52,
+    "image": "/assets/islamchannel/shows/uk-local-elections-london-decides.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "nc-islam-channel-news",
+    "posterTitle": "Islam Channel News",
+    "title": "Islam Channel News",
+    "summary": "Round up on National and International news across the world, with a focus on the War on Gaza.",
+    "detail": "News & Current Affairs · Islam Channel",
+    "footPrimary": "191 Episodes",
+    "footCategory": "News & Current Affairs",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/islam-channel-news.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "nc-newstalk",
+    "posterTitle": "NewsTalk",
+    "title": "NewsTalk",
+    "summary": "09th March 2023 – In this episode, Mas Patel speaks to Sana Ahmed (Sahara Salman’s mother) and her legal Consultant, Faryaal Hussain about the Thornton Heath gas explosion.",
+    "detail": "News & Current Affairs · Islam Channel",
+    "footPrimary": "3 Episodes",
+    "footCategory": "News & Current Affairs",
+    "durationMins": 28,
+    "image": "/assets/islamchannel/shows/newstalk.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "nc-the-debate",
+    "posterTitle": "The Debate",
+    "title": "The Debate",
+    "summary": "The Israel-Palestine War has ignited in the world, Ajmal Masroor will be debating the conflict with experts Oliver McTernan, Dr. Anas Altikriti, Nasim Ahmed, Wasif Mahmood & Prof. Bill Bowring.",
+    "detail": "News & Current Affairs · Islam Channel",
+    "footPrimary": "15 Episodes",
+    "footCategory": "News & Current Affairs",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/the-debate.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "nc-the-today-show",
+    "posterTitle": "The Today Show",
+    "title": "The Today Show",
+    "summary": "In this episode, Sahirah Javaid, Senior Press Officer at Muslim Hands, talks about Muslim Hands' Motherkind Report. The discussion centred on the difficulties facing mothers in conflict zones such as Afghanistan, Syria, Yemen, Gaza and Cox's Bazar, and why improving maternal health and wellbeing matters.",
+    "detail": "News & Current Affairs · Islam Channel",
+    "footPrimary": "44 Episodes",
+    "footCategory": "News & Current Affairs",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/the-today-show.jpg",
+    "crop": "center center"
+   }
+  ]
+ },
+ {
+  "id": "lifestyle-community",
+  "title": "Lifestyle & Community",
+  "description": "Thoughtful conversations on family wellbeing, neighbourhood life, and creative living.",
+  "items": [
+   {
+    "id": "lc-street-challenge",
+    "posterTitle": "Street Challenge",
+    "title": "Street Challenge",
+    "summary": "Join Tarek Ahmed as he travels across the UK speaking to ordinary members of the public, finding out how much they know about Islam.",
+    "detail": "Lifestyle & Community · Islam Channel",
+    "footPrimary": "6 Episodes",
+    "footCategory": "Lifestyle & Community",
+    "durationMins": 28,
+    "image": "/assets/islamchannel/shows/street-challenge.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "lc-young-muslim-writers-awards-25",
+    "posterTitle": "Young Muslim Writers Awards 25",
+    "title": "Young Muslim Writers Awards 25",
+    "summary": "The 2025 winners of the nationwide Young Muslim Writers Awards are announced at the annual ceremony, featuring performances, speeches from the judges, and readings from the winners.",
+    "detail": "Lifestyle & Community · Islam Channel",
+    "footPrimary": "9 Episodes",
+    "footCategory": "Lifestyle & Community",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/young-muslim-writers-awards-25.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "lc-ramadan-in-the-islamic-world",
+    "posterTitle": "Ramadan in the Islamic World",
+    "title": "Ramadan in the Islamic World",
+    "summary": "In southern Thailand, Ramadan is filled with coastal traditions, lively night bazaars, and colourful street food. Communities break the fast with unique Malay-Thai dishes, creating a warm and welcoming atmosphere for locals and visitors alike.",
+    "detail": "Lifestyle & Community · Islam Channel",
+    "footPrimary": "29 Episodes",
+    "footCategory": "Lifestyle & Community",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/ramadan-in-the-islamic-world.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "lc-the-muslim-bookshelf",
+    "posterTitle": "The Muslim Bookshelf",
+    "title": "The Muslim Bookshelf",
+    "summary": "On The Muslim Bookshelf, host Na'ima B. Robert sits down with author Aliyah Umm Raiyaan to discuss her bestselling book The Power of Du'a. She shares the journey behind writing the book and how it has helped readers reconnect with Allah through du’a. Discover how du’a can transform your relationship with Allah and bring you closer to Him.",
+    "detail": "Lifestyle & Community · Islam Channel",
+    "footPrimary": "4 Episodes",
+    "footCategory": "Lifestyle & Community",
+    "durationMins": 28,
+    "image": "/assets/islamchannel/shows/the-muslim-bookshelf.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "lc-salaam-britain",
+    "posterTitle": "Salaam Britain",
+    "title": "Salaam Britain",
+    "summary": "A morning show with lively chats and programming that features cookery, health, careers, spirituality and education.",
+    "detail": "Lifestyle & Community · Islam Channel",
+    "footPrimary": "511 Episodes",
+    "footCategory": "Lifestyle & Community",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/salaam-britain.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "lc-travel-with-me",
+    "posterTitle": "Travel With Me",
+    "title": "Travel With Me",
+    "summary": "With a separate host each week, Travel With Me series gives you an insight into the cultures of four different Muslims destinations.",
+    "detail": "Lifestyle & Community · Islam Channel",
+    "footPrimary": "6 Episodes",
+    "footCategory": "Lifestyle & Community",
+    "durationMins": 28,
+    "image": "/assets/islamchannel/shows/travel-with-me.jpg",
+    "crop": "center center"
+   }
+  ]
+ },
+ {
+  "id": "business-finance",
+  "title": "Business & Finance",
+  "description": "Ethical entrepreneurship, Islamic finance principles, and modern leadership insights.",
+  "items": [
+   {
+    "id": "bf-islam-channel-business-awards-20",
+    "posterTitle": "Islam Channel Business Awards 2024",
+    "title": "Islam Channel Business Awards 2024",
+    "summary": "Watch Islam Channel's third awards ceremony held at the Hilton London Metropole. Attended by around 1,000 distinguished individuals, including business leaders, parliamentarians, ambassadors and prominent personalities, ICBA 2024 showcases Britain’s finest business talent.",
+    "detail": "Business & Finance · Islam Channel",
+    "footPrimary": "1 Episode",
+    "footCategory": "Business & Finance",
+    "durationMins": 52,
+    "image": "/assets/islamchannel/shows/islam-channel-business-awards-2024.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "bf-the-halal-money-show",
+    "posterTitle": "The Halal Money Show",
+    "title": "The Halal Money Show",
+    "summary": "Join Ibrahim Khan as he delves into the key issues around Islamic finance.",
+    "detail": "Business & Finance · Islam Channel",
+    "footPrimary": "7 Episodes",
+    "footCategory": "Business & Finance",
+    "durationMins": 28,
+    "image": "/assets/islamchannel/shows/the-halal-money-show.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "bf-islamic-finance-jargon-buster",
+    "posterTitle": "Islamic Finance Jargon Buster",
+    "title": "Islamic Finance Jargon Buster",
+    "summary": "This series takes complex Islamic finance terms and breaks them down into digestible bites. Today we ask the question What is Islamic Finance?",
+    "detail": "Business & Finance · Islam Channel",
+    "footPrimary": "12 Episodes",
+    "footCategory": "Business & Finance",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/islamic-finance-jargon-buster.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "bf-the-islamic-economy",
+    "posterTitle": "The Islamic Economy",
+    "title": "The Islamic Economy",
+    "summary": "This documentary charts the rise of the Muslim pound; essentially the spending power of the Muslim consumer.",
+    "detail": "Business & Finance · Islam Channel",
+    "footPrimary": "1 Episode",
+    "footCategory": "Business & Finance",
+    "durationMins": 52,
+    "image": "/assets/islamchannel/shows/the-islamic-economy.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "bf-commodities",
+    "posterTitle": "Commodities",
+    "title": "Commodities",
+    "summary": "Five main commodities in one world. How do commodities affect our everyday life, and what affects them? This documentary unveils this hidden world.",
+    "detail": "Business & Finance · Islam Channel",
+    "footPrimary": "1 Episode",
+    "footCategory": "Business & Finance",
+    "durationMins": 52,
+    "image": "/assets/islamchannel/shows/commodities.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "bf-the-islamic-finance-show",
+    "posterTitle": "The Islamic Finance Show",
+    "title": "The Islamic Finance Show",
+    "summary": "Samina Kiyani and guests discuss the role gold plays in the Islamic Finance space.",
+    "detail": "Business & Finance · Islam Channel",
+    "footPrimary": "6 Episodes",
+    "footCategory": "Business & Finance",
+    "durationMins": 28,
+    "image": "/assets/islamchannel/shows/the-islamic-finance-show.jpg",
+    "crop": "center center"
+   }
+  ]
+ },
+ {
+  "id": "food-cooking",
+  "title": "Food & Cooking",
+  "description": "Regional kitchens, heirloom recipes, and warm hospitality shared around the table.",
+  "items": [
+   {
+    "id": "fc-cooking-outdoors",
+    "posterTitle": "Cooking Outdoors",
+    "title": "Cooking Outdoors",
+    "summary": "Meat Fillet with Pesto Sauce: Tender meat fillets topped with a vibrant pesto sauce made with fresh basil, garlic, pine nuts, and Parmesan cheese.",
+    "detail": "Food & Cooking · Islam Channel",
+    "footPrimary": "30 Episodes",
+    "footCategory": "Food & Cooking",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/cooking-outdoors.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "fc-food-in-the-quran",
+    "posterTitle": "Food in the Quran",
+    "title": "Food in the Quran",
+    "summary": "A series exploring the significance of food mentioned in the Quran.",
+    "detail": "Food & Cooking · Islam Channel",
+    "footPrimary": "3 Episodes",
+    "footCategory": "Food & Cooking",
+    "durationMins": 28,
+    "image": "/assets/islamchannel/shows/food-in-the-quran.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "fc-world-kitchen",
+    "posterTitle": "World Kitchen",
+    "title": "World Kitchen",
+    "summary": "Join our professional chefs and home cooks as they share tips on how they make their favourite dishes.",
+    "detail": "Food & Cooking · Islam Channel",
+    "footPrimary": "6 Episodes",
+    "footCategory": "Food & Cooking",
+    "durationMins": 28,
+    "image": "/assets/islamchannel/shows/world-kitchen.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "fc-haloodies",
+    "posterTitle": "Haloodies",
+    "title": "Haloodies",
+    "summary": "Cookery show full of mouth-watering dishes, great chefs and celebrity guests, presented by chef Nigel Brown.",
+    "detail": "Food & Cooking · Islam Channel",
+    "footPrimary": "7 Episodes",
+    "footCategory": "Food & Cooking",
+    "durationMins": 28,
+    "image": "/assets/islamchannel/shows/haloodies.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "fc-for-the-love-of-food",
+    "posterTitle": "For the Love of Food",
+    "title": "For the Love of Food",
+    "summary": "Join Shanaz Ayub and her special guests as she cooks up a storm in the kitchen.",
+    "detail": "Food & Cooking · Islam Channel",
+    "footPrimary": "5 Episodes",
+    "footCategory": "Food & Cooking",
+    "durationMins": 28,
+    "image": "/assets/islamchannel/shows/for-the-love-of-food.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "fc-come-iftar-with-me",
+    "posterTitle": "Come Iftar With Me",
+    "title": "Come Iftar With Me",
+    "summary": "In this episode of \"Come Iftar With Me,\" Chef Halima Ferreira shows us how to make a vibrant and nutritious health bowl with lemon, mustard, Yuzu Dressing. She starts by roasting butternut squash and Korean BBQ mushrooms in the oven, while she boils some oat groats on the stove. She then assembles the bowl, adding in a variety of colourful vegetables. Finally, she drizzles a zesty lemon, mustard, yuzu dressing over the top and seasons the bowl with salt and pepper. The result is a satisfying and flavourful dish that's perfect for a healthy Iftar.",
+    "detail": "Food & Cooking · Islam Channel",
+    "footPrimary": "20 Episodes",
+    "footCategory": "Food & Cooking",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/come-iftar-with-me.jpg",
+    "crop": "center center"
+   }
+  ]
+ },
+ {
+  "id": "kids-family",
+  "title": "Kids & Family",
+  "description": "Safe, imaginative stories, animations, and adventures made for young explorers.",
+  "items": [
+   {
+    "id": "kf-oriental-scholars",
+    "posterTitle": "Oriental Scholars",
+    "title": "Oriental Scholars",
+    "summary": "Oriental Scholars is an educational program which celebrates the scholars of our past. It sheds light on their accomplishments, and the influence they have left on modern times.",
+    "detail": "Kids & Family · Islam Channel",
+    "footPrimary": "15 Episodes",
+    "footCategory": "Kids & Family",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/oriental-scholars.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "kf-ibn-battuta",
+    "posterTitle": "Ibn Battuta",
+    "title": "Ibn Battuta",
+    "summary": "A series on the historical events that surrounded the explorer Ibn Battuta, whose heroism and humane efforts led to his recognition as one of the most quintessential explorers throughout documented history.",
+    "detail": "Kids & Family · Islam Channel",
+    "footPrimary": "30 Episodes",
+    "footCategory": "Kids & Family",
+    "durationMins": 48,
+    "image": "/assets/islamchannel/shows/ibn-battuta.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "kf-5-pillars-pop-quiz",
+    "posterTitle": "5 Pillars Pop Quiz",
+    "title": "5 Pillars Pop Quiz",
+    "summary": "Boost your Islamic knowledge while enjoying an exciting, family-friendly quiz show. 5 Pillars Pop Quiz features five levels that put contestants’ understanding of the deen to the test. A perfect blend of entertainment and education, it invites everyone at home to participate.",
+    "detail": "Kids & Family · Islam Channel",
+    "footPrimary": "20 Episodes",
+    "footCategory": "Kids & Family",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/5-pillars-pop-quiz.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "kf-team-noon",
+    "posterTitle": "Team Noon",
+    "title": "Team Noon",
+    "summary": "The Living Planet, Part 2. Will Team Noon be able to escape their captors and save the day?",
+    "detail": "Kids & Family · Islam Channel",
+    "footPrimary": "20 Episodes",
+    "footCategory": "Kids & Family",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/team-noon.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "kf-zayn-zayna",
+    "posterTitle": "Zayn & Zayna",
+    "title": "Zayn & Zayna",
+    "summary": "join Zayn and Zayna’s Little Farm for fun and adventures on the farm. Surrounded by animals and forever getting into scrapes, Zayna uses her grandmother’s precious book to solve problems like a super-hero!",
+    "detail": "Kids & Family · Islam Channel",
+    "footPrimary": "9 Episodes",
+    "footCategory": "Kids & Family",
+    "durationMins": 38,
+    "image": "/assets/islamchannel/shows/zayn-zayna.jpg",
+    "crop": "center center"
+   },
+   {
+    "id": "kf-bilal-a-new-breed-of-hero",
+    "posterTitle": "Bilal: A New Breed of Hero",
+    "title": "Bilal: A New Breed of Hero",
+    "summary": "2018 Genre: Animation, Action | Starring: Adewale Akinnuoye-Agbaje, Ian Mcshane, China Anne McClain | Director: Ayman Jamal, Khurram Alavi",
+    "detail": "Kids & Family · Islam Channel",
+    "footPrimary": "1 Episode",
+    "footCategory": "Kids & Family",
+    "durationMins": 52,
+    "image": "/assets/islamchannel/shows/bilal-a-new-breed-of-hero.jpg",
+    "crop": "center center"
+   }
+  ]
+ }
+]

@@ -1,0 +1,4 @@
+.card { width: 34rem; padding: 1.25rem 1.75rem 1.5rem; border-radius: var(--r-lg); background: var(--surface); box-shadow: inset 0 0 0 0.0625rem rgba(255, 255, 255, 0.14); }
+.arabic { font: 500 2rem/3.25rem 'Noto Naskh Arabic', 'Geeza Pro', 'Noto Sans Arabic', serif; }
+.meaning { margin-top: 0.5rem; font-size: 1.5rem; line-height: 2.125rem; }
+.source { margin-top: 0.5rem; font-size: 1.5rem; line-height: 2rem; color: var(--muted); }
