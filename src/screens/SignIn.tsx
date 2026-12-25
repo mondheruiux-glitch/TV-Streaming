@@ -28,7 +28,7 @@ export default function SignIn() {
     <main aria-label="Sign in">
       <PosterWall />
       <FocusGroup focusKey="signin" remember className={css.content}>
-        <div className={`${css.card} ${import.meta.env.VITE_DEMO ? css.roomy : ''}`}>
+        <div className={`${css.card} ${import.meta.env.VITE_DEMO_PROFILE ? css.roomy : ''}`}>
           <FocusGroup focusKey="signin-tabs" remember prefer={`signin/${mode}`} className={css.tabs}>
             {(Object.keys(MODES) as Mode[]).map((m) => (
               <Focusable key={m} focusKey={`signin/${m}`} label={MODES[m].tab} pressed={m === mode} className={`${css.tab} ${m === mode ? css.current : ''}`} onFocus={() => setMode(m)} onSelect={() => setMode(m)}>
@@ -42,7 +42,7 @@ export default function SignIn() {
             <li><span>{act}</span></li>
             <li><span>{SIGN_IN_SERVER ? 'Check that the letters match, then tap “Sign in this TV”.' : 'Your account works on the website. This TV cannot use it yet, so My List stays on this TV.'}</span></li>
           </ol>
-          {import.meta.env.VITE_DEMO && (
+          {import.meta.env.VITE_DEMO_PROFILE && (
             <div className={css.demo}><Button focusKey="signin/demo" label="Demo: show the profile" onSelect={showDemoProfile} /></div>
           )}
           {SIGN_IN_SERVER ? <TvCode isNew={mode === 'signup'} /> : (
