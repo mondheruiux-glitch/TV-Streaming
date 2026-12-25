@@ -1,4 +1,4 @@
-import { hasAccount, setAccount } from './store';
+import { readAccount, setAccount } from './store';
 
 let loading: Promise<typeof import('./firebase')> | undefined;
 const firebase = () => {
@@ -9,12 +9,18 @@ const firebase = () => {
   return loading;
 };
 
+/** A made-up person, so the profile can be looked at without signing in. Review builds only (VITE_DEMO). */
+export const showDemoProfile = () => setAccount({ name: 'Demo Viewer', email: 'demo@example.com', since: new Date().toISOString(), demo: true });
+// Firebase knows nothing about that person: asking it would sign them out.
+const isDemo = () => !!import.meta.env.VITE_DEMO && !!readAccount()?.demo;
+
 /** Checks a remembered sign-in once Home has had time to appear. */
 export function checkAccountLater() {
-  if (hasAccount()) setTimeout(() => { firebase().catch(() => {}); }, 3000);
+  if (readAccount() && !isDemo()) setTimeout(() => { firebase().catch(() => {}); }, 3000);
 }
 export const signInWith = async (token: string) => { await (await firebase()).enter(token); };
 export async function signOutTv() {
+  if (isDemo()) { setAccount(null); return; }
   const m = await firebase().catch(() => null);
   await m?.leave();
   setAccount(null);

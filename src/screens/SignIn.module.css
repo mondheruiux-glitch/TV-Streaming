@@ -9,6 +9,9 @@
 .steps { width: 40rem; margin: 2rem 0 0; padding: 0; list-style: none; counter-reset: step; display: grid; gap: 1.25rem; }
 .steps li { counter-increment: step; display: grid; grid-template-columns: 2.5rem 1fr; gap: 1.25rem; color: var(--soft); }
 .steps li::before { content: counter(step); width: 2.5rem; height: 2.5rem; border-radius: 50%; background: rgba(255, 255, 255, 0.16); text-align: center; font-size: 1.5rem; line-height: 2.5rem; font-weight: 650; color: #fff; }
+/* Room for the demo button above the line under the steps. Same centre as the card. */
+.roomy { top: 10.75rem; height: 46rem; }
+.demo { display: flex; margin-top: 2rem; }
 .note { position: absolute; left: 4rem; bottom: 3.5rem; width: 40rem; font-size: 1.5rem; line-height: 2.125rem; color: var(--muted); }
 .note b { font-weight: 600; color: var(--soft); }
 .scan { position: absolute; top: 3.5rem; right: 4rem; width: 28rem; text-align: center; }

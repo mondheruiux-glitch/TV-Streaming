@@ -46,7 +46,7 @@ const listStore = createStore<string[]>('ic_tv_my_list_v1', []);
 
 const adhkarStore = createStore<boolean>('ic_tv_adhkar_v1', true);
 const adhkarSeenStore = createStore<string>('ic_tv_adhkar_seen_v1', '');
-export interface Account { name: string; email: string; /** ISO date */ since: string }
+export interface Account { name: string; email: string; /** ISO date */ since: string; /** Made up, in review builds only */ demo?: boolean }
 const accountStore = createStore<Account | null>('ic_tv_account_v1', null);
 const cityStore = createStore<string>('ic_tv_city_v1', 'london');
 
@@ -55,7 +55,7 @@ export const useMyList = () => useSyncExternalStore(listStore.subscribe, listSto
 export const useCityId = () => useSyncExternalStore(cityStore.subscribe, cityStore.read);
 export const setCityId = (id: string) => cityStore.write(id);
 export const useAccount = () => useSyncExternalStore(accountStore.subscribe, accountStore.read);
-export const hasAccount = () => accountStore.read() !== null;
+export const readAccount = accountStore.read;
 export const setAccount = (account: Account | null) => accountStore.write(account);
 export const useAdhkarOn = () => useSyncExternalStore(adhkarStore.subscribe, adhkarStore.read);
 export const setAdhkarOn = (on: boolean) => adhkarStore.write(on);
