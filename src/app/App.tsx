@@ -6,12 +6,12 @@ import Donate from '../screens/Donate';
 import Home from '../screens/Home';
 import Live from '../screens/Live';
 import MyList from '../screens/MyList';
-import NotReady from '../screens/NotReady';
 import Prayer from '../screens/Prayer';
 import Profile from '../screens/Profile';
 import Search from '../screens/Search';
 import Settings from '../screens/Settings';
 import Show from '../screens/Show';
+import Watch from '../screens/Watch';
 import { AdhkarReminder } from './AdhkarReminder';
 import { SideMenu, tabKey } from './SideMenu';
 
@@ -23,14 +23,8 @@ function ShowRoute() {
 }
 
 function WatchRoute() {
-  const { ep } = useParams();
-  return (
-    <NotReady
-      title={ep ? `Episode ${ep} has no video yet` : 'This title has no video yet'}
-      text="The channel has not supplied episode videos. The player arrives in Phase 3."
-      action="Go back"
-    />
-  );
+  const { id = '', ep } = useParams();
+  return <Watch key={`${id}/${ep}`} id={id} ep={ep} />;
 }
 
 export default function App() {

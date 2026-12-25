@@ -59,7 +59,7 @@ function ShowPage({ programme: p }: { programme: Programme }) {
 
   const scrolled = isSeries && section !== 'top';
   const top = () => setSection('top');
-  const watch = (ep: number) => nav(isSeries ? `/watch/${p.id}/${ep}` : `/watch/${p.id}`);
+  const watch = (ep: number, restart = false) => nav(isSeries ? `/watch/${p.id}/${ep}` : `/watch/${p.id}`, { state: { restart } });
   const playLabel = `${resume ? 'Resume' : 'Play'}${isSeries ? ` episode ${resume?.episode ?? 1}` : ''}`;
 
   return (
@@ -75,7 +75,7 @@ function ShowPage({ programme: p }: { programme: Programme }) {
             <ShowProgress programme={p} progress={saved} />
             <FocusGroup focusKey="show-actions" remember className={css.actions}>
               <Button focusKey="show/play" label={playLabel} icon={<Play fill="currentColor" />} onSelect={() => watch(resume?.episode ?? 1)} onFocus={top} />
-              {resume && <IconButton focusKey="show/restart" label="Restart" icon={<RotateCcw />} onSelect={() => watch(resume.episode)} onFocus={top} />}
+              {resume && <IconButton focusKey="show/restart" label="Restart" icon={<RotateCcw />} onSelect={() => watch(resume.episode, true)} onFocus={top} />}
               <IconButton focusKey="show/list" label={inList ? 'In My List' : 'Add to My List'} icon={inList ? <Check /> : <Plus />} pressed={inList} onSelect={() => toggleInList(p.id)} onFocus={top} />
               {p.description.length > LONG_TEXT && <IconButton focusKey="show/read" label="Read more" icon={<Info />} onSelect={() => setReading(true)} onFocus={top} />}
             </FocusGroup>

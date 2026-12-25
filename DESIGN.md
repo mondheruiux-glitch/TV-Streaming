@@ -34,6 +34,7 @@ Artwork fills the top 672 px and fades into the page on the left and at the bott
 - Browse and Search: choices on the left, a 3-column card grid on the right. Grids move by whole rows, so no card is cut under a heading.
 - Live: the picture fills the screen. Down brings up today and tomorrow over it; Back puts them away. There is no separate Schedule screen.
 - Live full screen button: a browser's full screen toggle. Hidden where the browser has none, since a TV is already full screen.
+- Episode player: a preview until the channel supplies videos. Artwork stands in for the picture, with timeline, play, 10 seconds back and forward, and next episode. It says it is a preview and saves no progress.
 - Prayer: the website's page on one screen. The sky changes with the prayer; its colours and icons live in `Sky.tsx` and are used nowhere else.
 - Prayer in the menu: an icon, the next prayer's name and its time, always visible.
 - Sign in: the website's drifting poster wall behind one flat card. Two tabs, three steps and a code; nobody types with the remote.
