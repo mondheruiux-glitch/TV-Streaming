@@ -7,6 +7,7 @@ import { Focusable } from '../focus/Focusable';
 import { FocusGroup } from '../focus/FocusGroup';
 import { useScreenFocus } from '../focus/useScreenFocus';
 import { Button } from '../ui/Button';
+import { Glass } from '../ui/Glass';
 import { PosterWall } from '../ui/PosterWall';
 import { QrCode } from '../ui/QrCode';
 import css from './SignIn.module.css';
@@ -29,6 +30,7 @@ export default function SignIn() {
       <PosterWall />
       <FocusGroup focusKey="signin" remember className={css.content}>
         <div className={`${css.card} ${import.meta.env.VITE_DEMO_PROFILE ? css.roomy : ''}`}>
+          <Glass><PosterWall blurred /></Glass>
           <FocusGroup focusKey="signin-tabs" remember prefer={`signin/${mode}`} className={css.tabs}>
             {(Object.keys(MODES) as Mode[]).map((m) => (
               <Focusable key={m} focusKey={`signin/${m}`} label={MODES[m].tab} pressed={m === mode} className={`${css.tab} ${m === mode ? css.current : ''}`} onFocus={() => setMode(m)} onSelect={() => setMode(m)}>

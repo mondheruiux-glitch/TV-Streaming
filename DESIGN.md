@@ -37,7 +37,8 @@ Artwork fills the top 672 px and fades into the page on the left and at the bott
 - Episode player: a preview until the channel supplies videos. Artwork stands in for the picture, with timeline, play, 10 seconds back and forward, and next episode. It says it is a preview and saves no progress.
 - Prayer: the website's page on one screen. The sky changes with the prayer; its colours and icons live in `Sky.tsx` and are used nowhere else.
 - Prayer in the menu: an icon, the next prayer's name and its time, always visible.
-- Sign in: the website's drifting poster wall behind one flat card. Two tabs, three steps and a code; nobody types with the remote.
+- Glass: the sign-in card and the Donate card are frosted glass (`ui/Glass`). The blur is made in advance (`scripts/glass.py`), never live.
+- Sign in: the website's drifting poster wall behind one glass card. Two tabs, three steps and a code; nobody types with the remote.
 - Codes to scan: black on white with an empty edge, at least 28rem wide, always with the web address in words nearby on sign-in and Donate.
 - Donate: the website's picture and words, one code, one button.
 - Adhkar reminder: a small card, top right, on Home and My List only. It waits for 5 still seconds, stays 14, never takes focus, comes once per prayer, and can be turned off in Settings.

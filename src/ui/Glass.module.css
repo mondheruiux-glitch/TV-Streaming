@@ -1,0 +1,7 @@
+/* The mask makes old engines cut moving layers to the rounded corners. */
+.glass { position: absolute; top: 0; left: 0; right: 0; bottom: 0; z-index: -1; overflow: hidden; border-radius: inherit; background: var(--surface); -webkit-mask-image: -webkit-radial-gradient(#fff, #000); }
+.behind { position: absolute; top: calc(-1 * var(--y)); left: calc(-1 * var(--x)); width: 120rem; height: 67.5rem; }
+/* The pane itself: a light tint, a sheen from the top left and a bright rim. */
+.glass::after { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; border-radius: inherit;
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.04) 28%, rgba(255, 255, 255, 0) 55%, rgba(255, 255, 255, 0.05) 100%), rgba(28, 22, 36, 0.6);
+  box-shadow: inset 0 0 0 0.0625rem rgba(255, 255, 255, 0.24), inset 0 0.125rem 0 rgba(255, 255, 255, 0.32), inset 0 0 3.5rem rgba(255, 255, 255, 0.07); }

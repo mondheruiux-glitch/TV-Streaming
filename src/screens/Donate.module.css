@@ -5,6 +5,7 @@
 .text h1 { font: 800 5.5rem/6rem var(--display); letter-spacing: -0.03em; }
 .text p { width: 46rem; margin-top: 2rem; font-size: 2rem; line-height: 2.875rem; color: var(--soft); }
 .action { display: grid; justify-content: start; margin-top: 2.75rem; }
-.scan { position: absolute; top: 10rem; right: var(--safe-x); width: 40rem; padding: 3rem; border-radius: 2rem; background: var(--ink); box-shadow: inset 0 0 0 0.0625rem rgba(255, 255, 255, 0.2); }
+/* A pane of glass over the picture (ui/Glass). --x is the screen less the safe area and the width, --y the top. */
+.scan { --x: 74rem; --y: 10rem; position: absolute; z-index: 0; top: var(--y); right: var(--safe-x); width: 40rem; padding: 3rem; border-radius: 2.5rem; box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.5); }
 .scan h2 { margin-top: 2rem; font-size: 2.25rem; line-height: 2.75rem; font-weight: 600; }
 .scan p { margin-top: 0.75rem; color: var(--soft); }

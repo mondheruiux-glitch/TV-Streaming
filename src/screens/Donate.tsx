@@ -3,6 +3,7 @@ import { LINKS, SITE_NAME } from '../core/site';
 import { FocusGroup } from '../focus/FocusGroup';
 import { useScreenFocus } from '../focus/useScreenFocus';
 import { Button } from '../ui/Button';
+import { Glass } from '../ui/Glass';
 import { QrCode } from '../ui/QrCode';
 import css from './Donate.module.css';
 
@@ -21,6 +22,7 @@ export default function Donate() {
           <div className={css.action}><Button focusKey="donate/done" label="Back to Home" onSelect={() => nav('/')} /></div>
         </div>
         <section className={css.scan}>
+          <Glass><img className={css.picture} src="./assets/glass/donate.jpg" alt="" /></Glass>
           <QrCode url={LINKS.donate} label={`Code that opens ${LINKS.donate}`} size={34} />
           <h2>Scan to donate</h2>
           <p>Choose the amount on your phone.</p>
