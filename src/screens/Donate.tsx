@@ -7,7 +7,7 @@ import { Glass } from '../ui/Glass';
 import { QrCode } from '../ui/QrCode';
 import css from './Donate.module.css';
 
-/** Words and picture from the website's donate page. The giving itself happens on the phone. */
+/** Words from the website's donate page, over a sunset picture made for this screen. The giving itself happens on the phone. */
 export default function Donate() {
   const nav = useNavigate();
   useScreenFocus('donate/done');

@@ -1,5 +1,5 @@
 .picture { position: absolute; top: 0; left: 0; width: 120rem; height: 67.5rem; }
-.shade { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(to right, rgba(19, 16, 21, 0.94) 0%, rgba(19, 16, 21, 0.78) 45%, rgba(19, 16, 21, 0.35) 100%); }
+.shade { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(to right, rgba(19, 16, 21, 0.82) 0%, rgba(19, 16, 21, 0.45) 40%, rgba(19, 16, 21, 0) 75%); }
 .content { position: absolute; top: 0; left: 7rem; right: 0; bottom: 0; }
 .text { position: absolute; top: 17rem; left: 2rem; width: 54rem; }
 .text h1 { font: 800 5.5rem/6rem var(--display); letter-spacing: -0.03em; }
